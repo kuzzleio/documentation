@@ -460,6 +460,14 @@
     "icon": "/logos/paas-logo.svg",
     "released": true
   },
+  "/hypervision/2": {
+    "kuzzleMajor": 2,
+    "name": "Hypervision",
+    "version": 2,
+    "section": "hypervision",
+    "icon": "/logos/logo-dashboard.svg",
+    "released": true
+  },
   "/official-plugins/multi-tenancy/1": {
     "kuzzleMajor": 2,
     "version": 1,
