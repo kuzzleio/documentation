@@ -122,6 +122,45 @@ export const IOT_4_SECTIONS: NavEntry[] = [
     path: '/iot-platform/4/frontend-framework/',
     match: ['/iot-platform/4/frontend-framework'],
   },
+  {
+    id: 'release-notes',
+    text: 'Release notes',
+    path: '/iot-platform/4/release-notes/',
+    match: ['/iot-platform/4/release-notes'],
+  },
+];
+
+export const HYPERVISION_2_SECTIONS: NavEntry[] = [
+  {
+    id: 'guide',
+    text: 'Guide',
+    path: '/hypervision/2/guides/',
+    match: ['/hypervision/2/guides'],
+  },
+  {
+    id: 'api',
+    text: 'API',
+    path: '/hypervision/2/api/',
+    match: ['/hypervision/2/api'],
+  },
+  {
+    id: 'backend-framework',
+    text: 'Backend Framework',
+    path: '/hypervision/2/backend-framework/',
+    match: ['/hypervision/2/backend-framework'],
+  },
+  {
+    id: 'frontend-framework',
+    text: 'Frontend Framework',
+    path: '/hypervision/2/frontend-framework/',
+    match: ['/hypervision/2/frontend-framework'],
+  },
+  {
+    id: 'release-notes',
+    text: 'Release notes',
+    path: '/hypervision/2/release-notes/',
+    match: ['/hypervision/2/release-notes'],
+  },
 ];
 
 export const PRODUCTS: Product[] = released<Product>([
@@ -134,6 +173,17 @@ export const PRODUCTS: Product[] = released<Product>([
     sharedSections: true,
     private: true,
     // Until IoT Platform 4 is released on iot-platform's `stable` branch.
+    stagingOnly: true,
+  },
+  {
+    id: 'hypervision-2',
+    text: 'Kuzzle Hypervision v2',
+    path: '/hypervision/2/',
+    match: ['/hypervision/2'],
+    sections: HYPERVISION_2_SECTIONS,
+    sharedSections: true,
+    private: true,
+    // Until Hypervision 2 is released on hypervision's `2-stable` branch.
     stagingOnly: true,
   },
   {
@@ -181,6 +231,18 @@ export const CATALOG: CatalogEntry[] = released<CatalogEntry>([
       'Asset management, data ingestion, business rules, alerts and security: build your IoT applications.',
     private: true,
     // Until IoT Platform 4 is released on iot-platform's `stable` branch.
+    stagingOnly: true,
+  },
+  {
+    id: 'hypervision-2',
+    text: 'Kuzzle Hypervision',
+    path: '/hypervision/2/',
+    match: ['/hypervision/2'],
+    icon: '/logos/logo-dashboard.svg',
+    description:
+      'The territory operations application built on Kuzzle IoT: lighting, buildings, water, parking and more.',
+    private: true,
+    // Until Hypervision 2 is released on hypervision's `2-stable` branch.
     stagingOnly: true,
   },
   {

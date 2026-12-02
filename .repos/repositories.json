@@ -464,5 +464,16 @@
     "deploy_path": "/official-plugins/mapping-migration/1/",
     "name": "kuzzle-plugin-mapping-migration-1",
     "private": true
+  },
+  {
+    "url": "https://github.com/kuzzleio/hypervision.git",
+    "repo_name": "hypervision",
+    "doc_version": 2,
+    "stable": "2-stable",
+    "dev": "2-dev",
+    "deploy_path": "/hypervision/2/",
+    "name": "hypervision-2",
+    "private": true,
+    "production": false
   }
 ]
